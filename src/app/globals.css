@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Harry Potter typeface (self-hosted in /public/fonts). */
+@font-face {
+  font-family: "Harry Potter";
+  src: url("/fonts/harry-potter.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-midnight: #161d2b;
+  --color-parchment: #f3e9d2;
+}
+
+html,
+body {
+  background: #000;
+}
+
+body {
+  color: var(--color-parchment);
+}
+
+/* Font aliases kept from the original design (`font-harry`, `font-script`, …). */
+.font-harry {
+  font-family: "Harry Potter", var(--font-harry-src), "Cinzel Decorative", serif;
+}
+
+.font-serif {
+  font-family: var(--font-serif-src), Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-script-src), cursive;
+}
+
+::selection {
+  background: rgba(233, 215, 168, 0.35);
+}
