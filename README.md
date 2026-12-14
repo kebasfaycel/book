@@ -1,11 +1,7 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
 
 # book
 
-A Next.js app with a single empty book — your original `Bookshelf`
-component, used as-is (SRC logos and back-cover text removed), holding one
-blank book on a black background: a title set in the Harry Potter font and
-centered on the cover, no author, and 10 empty pages.
+A Next.js app with a single empty 3d book — 
 
 ## Screenshot
 
